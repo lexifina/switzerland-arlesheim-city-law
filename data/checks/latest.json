@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T08:34:01Z",
+ "generated": "2026-11-29T06:57:49Z",
  "latest": {
   "lexwork-arlesheim-city|switzerland/basel-landschaft/arlesheim/acts": {
    "attempt": 1,
@@ -23,14 +23,14 @@
     "repo": 62,
     "source_in_scope": 62
    },
-   "check_id": "ch-lexwork-arlesheim-city-20261128T054717Z",
+   "check_id": "ch-lexwork-arlesheim-city-20261129T053932Z",
    "commits": null,
    "corpus": "switzerland/basel-landschaft/arlesheim/acts",
    "error": null,
-   "finished": "2026-11-28T05:47:47Z",
+   "finished": "2026-11-29T05:40:03Z",
    "flags": [
     {
-     "detail": "3 of 31 texts differ from the source",
+     "detail": "4 of 30 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
@@ -52,7 +52,7 @@
    },
    "snapshot": "132 entries, 132 in force (arlesheim.tlex.ch)",
    "source": "lexwork-arlesheim-city",
-   "started": "2026-11-28T05:47:17Z",
+   "started": "2026-11-29T05:39:32Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -67,6 +67,7 @@
    "verify": {
     "cycle_days": 7,
     "examples": [
+     "7.7-1 (7-7-1): 2023-09-01",
      "7.1-2.1 (7-1-2-1): 2021-11-30",
      "6.6-1 (6-6-1): 2022-07-01",
      "1.7-1.1 (1-7-1-1): 2022-01-01"
@@ -77,8 +78,8 @@
     "not_compared_why": null,
     "ok": false,
     "swept": 12,
-    "versions_checked": 31,
-    "versions_differ": 3
+    "versions_checked": 30,
+    "versions_differ": 4
    }
   }
  },
