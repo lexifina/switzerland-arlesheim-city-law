@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Arlesheim only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-02 05:39 UTC, Arlesheim: systematic collection (arlesheim.tlex.ch): 21 addresses read; 0 added, 0 changed, 0 removed; no change; 10 not published, 0 of them with no reason. Flags: `verify-differ`.
+**Last check:** 2026-12-03 05:43 UTC, Arlesheim: systematic collection (arlesheim.tlex.ch): 21 addresses read; 0 added, 0 changed, 0 removed; no change; 9 not published, 0 of them with no reason. Flags: `verify-differ`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Arlesheim: systematic collection (arlesheim.tlex.ch)](https://arlesheim.tlex.ch/) | `<act>/` | daily | 2026-12-02 05:39 UTC | no change | watched |
+| [Arlesheim: systematic collection (arlesheim.tlex.ch)](https://arlesheim.tlex.ch/) | `<act>/` | daily | 2026-12-03 05:43 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-03 05:43](checks/2026-12.md#ch-lexwork-arlesheim-city-20261203t054314z) | lexwork-arlesheim-city | 21 | 0 | 0 | 0 | 9 (0) | no change `verify-differ` | — |
 | [2026-12-02 05:39](checks/2026-12.md#ch-lexwork-arlesheim-city-20261202t053921z) | lexwork-arlesheim-city | 21 | 0 | 0 | 0 | 10 (0) | no change `verify-differ` | — |
 | [2026-12-01 05:49](checks/2026-12.md#ch-lexwork-arlesheim-city-20261201t054924z) | lexwork-arlesheim-city | 23 | 0 | 0 | 0 | 10 (0) | no change `verify-differ` | — |
 | [2026-11-30 05:43](checks/2026-11.md#ch-lexwork-arlesheim-city-20261130t054328z) | lexwork-arlesheim-city | 28 | 0 | 0 | 0 | 9 (0) | no change `verify-differ` | — |
