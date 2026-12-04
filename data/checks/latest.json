@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T06:24:04Z",
+ "generated": "2026-12-04T06:28:26Z",
  "latest": {
   "lexwork-arlesheim-city|switzerland/basel-landschaft/arlesheim/acts": {
    "attempt": 1,
@@ -23,14 +23,14 @@
     "repo": 62,
     "source_in_scope": 62
    },
-   "check_id": "ch-lexwork-arlesheim-city-20261203T054314Z",
+   "check_id": "ch-lexwork-arlesheim-city-20261204T054428Z",
    "commits": null,
    "corpus": "switzerland/basel-landschaft/arlesheim/acts",
    "error": null,
-   "finished": "2026-12-03T05:43:41Z",
+   "finished": "2026-12-04T05:44:55Z",
    "flags": [
     {
-     "detail": "5 of 33 texts differ from the source",
+     "detail": "5 of 36 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
@@ -52,7 +52,7 @@
    },
    "snapshot": "132 entries, 132 in force (arlesheim.tlex.ch)",
    "source": "lexwork-arlesheim-city",
-   "started": "2026-12-03T05:43:14Z",
+   "started": "2026-12-04T05:44:28Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -67,22 +67,19 @@
    "verify": {
     "cycle_days": 7,
     "examples": [
+     "7.1-2.1 (7-1-2-1): 2021-11-30",
      "6.6-1 (6-6-1): 2022-07-01",
      "1.7-1.1 (1-7-1-1): 2022-01-01",
      "1.1-1 (1-1-1): 2021-09-26",
-     "7.7-1 (7-7-1): 2023-09-01",
-     "7.1-2.1 (7-1-2-1): 2021-11-30"
+     "7.7-1 (7-7-1): 2023-09-01"
     ],
     "held": 62,
     "method": "each act compared this check (13 of 62: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from arlesheim.tlex.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
-    "not_compared": {
-     "50-pdf-erlasse-01.json": 1,
-     "60-richtlinien-vergabewesen.json": 1
-    },
-    "not_compared_why": "acts held from parts built by another route (not the collection's XHTML through the builder's parse), e.g. a verification pass or PDF annexes",
+    "not_compared": {},
+    "not_compared_why": null,
     "ok": false,
     "swept": 13,
-    "versions_checked": 33,
+    "versions_checked": 36,
     "versions_differ": 5
    }
   }
