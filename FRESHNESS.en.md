@@ -8,7 +8,7 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Arlesheim: systematic collection (arlesheim.tlex.ch) · `switzerland/basel-landschaft/arlesheim/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-06 05:51 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-07 05:45 UTC**.
 - Acts held here: 62; current at the source: 62; changed at the source since the version held here: 0; no longer at the source: 0.
 - Compared with the source in this read: 13 of the 62 acts held here; the others were not compared in this read (see the check's note).
 - Not published: 9 (held here, no longer at the source: 9); with no reason: 0.
