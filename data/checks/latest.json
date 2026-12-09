@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T06:30:59Z",
+ "generated": "2026-12-09T16:22:14Z",
  "latest": {
   "lexwork-arlesheim-city|switzerland/basel-landschaft/arlesheim/acts": {
    "attempt": 1,
@@ -13,7 +13,7 @@
     "unreadable": 0
    },
    "census": {
-    "checked": 13,
+    "checked": 14,
     "current": 62,
     "gone": 0,
     "held": 62,
@@ -23,26 +23,26 @@
     "repo": 62,
     "source_in_scope": 62
    },
-   "check_id": "ch-lexwork-arlesheim-city-20261208T054807Z",
+   "check_id": "ch-lexwork-arlesheim-city-20261209T154254Z",
    "commits": null,
    "corpus": "switzerland/basel-landschaft/arlesheim/acts",
    "error": null,
-   "finished": "2026-12-08T05:48:36Z",
+   "finished": "2026-12-09T15:43:22Z",
    "flags": [
     {
-     "detail": "5 of 36 texts differ from the source",
+     "detail": "5 of 39 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
    "gap": 10,
-   "note": "arlesheim.tlex.ch: index of 132 acts (132 in force); held 62; 0 in force and in scope not held yet, 61 out of scope (land-use plans, concessions, directives, forms: as the builder), 9 published only as PDF; 13 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
+   "note": "arlesheim.tlex.ch: index of 132 acts (132 in force); held 62; 0 in force and in scope not held yet, 61 out of scope (land-use plans, concessions, directives, forms: as the builder), 9 published only as PDF; 14 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 21,
+   "requests": 22,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -52,7 +52,7 @@
    },
    "snapshot": "132 entries, 132 in force (arlesheim.tlex.ch)",
    "source": "lexwork-arlesheim-city",
-   "started": "2026-12-08T05:48:07Z",
+   "started": "2026-12-09T15:42:54Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -74,12 +74,14 @@
      "6.6-1 (6-6-1): 2022-07-01"
     ],
     "held": 62,
-    "method": "each act compared this check (13 of 62: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from arlesheim.tlex.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
-    "not_compared": {},
-    "not_compared_why": null,
+    "method": "each act compared this check (14 of 62: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from arlesheim.tlex.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
+    "not_compared": {
+     "60-richtlinien-vergabewesen.json": 1
+    },
+    "not_compared_why": "acts held from parts built by another route (not the collection's XHTML through the builder's parse), e.g. a verification pass or PDF annexes",
     "ok": false,
-    "swept": 13,
-    "versions_checked": 36,
+    "swept": 14,
+    "versions_checked": 39,
     "versions_differ": 5
    }
   }
