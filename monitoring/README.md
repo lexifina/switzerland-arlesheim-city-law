@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Arlesheim: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-12 15:06 UTC, Arlesheim: Systematische Sammlung (arlesheim.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-13 15:06 UTC, Arlesheim: Systematische Sammlung (arlesheim.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,11 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-13 15:06](checks/2026-12.md#ch-lexwork-arlesheim-city-20261213t150620z) | lexwork-arlesheim-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-13 14:06](checks/2026-12.md#ch-lexwork-arlesheim-city-20261213t140622z) | lexwork-arlesheim-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-13 13:06](checks/2026-12.md#ch-lexwork-arlesheim-city-20261213t130628z) | lexwork-arlesheim-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-13 12:06](checks/2026-12.md#ch-lexwork-arlesheim-city-20261213t120627z) | lexwork-arlesheim-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-13 05:27](checks/2026-12.md#ch-lexwork-arlesheim-city-20261213t052710z) | lexwork-arlesheim-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-12 15:06](checks/2026-12.md#ch-lexwork-arlesheim-city-20261212t150617z) | lexwork-arlesheim-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-12 14:06](checks/2026-12.md#ch-lexwork-arlesheim-city-20261212t140619z) | lexwork-arlesheim-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-12 13:06](checks/2026-12.md#ch-lexwork-arlesheim-city-20261212t130626z) | lexwork-arlesheim-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
