@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-19T15:08:20Z",
+ "generated": "2026-12-20T16:52:06Z",
  "latest": {
   "lexwork-arlesheim-city|switzerland/basel-landschaft/arlesheim/acts": {
-   "attempt": 7,
+   "attempt": 4,
    "audit": null,
    "census": {},
-   "check_id": "ch-lexwork-arlesheim-city-20261219T150627Z",
+   "check_id": "ch-lexwork-arlesheim-city-20261220T165028Z",
    "commits": null,
    "corpus": "switzerland/basel-landschaft/arlesheim/acts",
    "error": "RuntimeError: switzerland-arlesheim-city-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-19T15:06:29Z",
+   "finished": "2026-12-20T16:50:30Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "lexwork-arlesheim-city",
-   "started": "2026-12-19T15:06:27Z",
+   "started": "2026-12-20T16:50:28Z",
    "unexplained": 0,
    "verify": null
   }
