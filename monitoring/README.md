@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Arlesheim: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-22 15:06 UTC, Arlesheim: Systematische Sammlung (arlesheim.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-26 21:24 UTC, Arlesheim: Systematische Sammlung (arlesheim.tlex.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,9 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 21:24](checks/2026-12.md#ch-lexwork-arlesheim-city-20261226t212428z) | lexwork-arlesheim-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-23 08:09](checks/2026-12.md#ch-lexwork-arlesheim-city-20261223t080908z) | lexwork-arlesheim-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-23 05:19](checks/2026-12.md#ch-lexwork-arlesheim-city-20261223t051946z) | lexwork-arlesheim-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 15:06](checks/2026-12.md#ch-lexwork-arlesheim-city-20261222t150649z) | lexwork-arlesheim-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 14:09](checks/2026-12.md#ch-lexwork-arlesheim-city-20261222t140927z) | lexwork-arlesheim-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-22 13:09](checks/2026-12.md#ch-lexwork-arlesheim-city-20261222t130906z) | lexwork-arlesheim-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
@@ -122,9 +125,6 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 | [2026-11-29 05:39](checks/2026-11.md#ch-lexwork-arlesheim-city-20261129t053932z) | lexwork-arlesheim-city | 27 | 0 | 0 | 0 | 9 (0) | keine Änderung `verify-differ` | — |
 | [2026-11-28 05:47](checks/2026-11.md#ch-lexwork-arlesheim-city-20261128t054717z) | lexwork-arlesheim-city | 27 | 0 | 0 | 0 | 9 (0) | keine Änderung `verify-differ` | — |
 | [2026-11-27 05:49](checks/2026-11.md#ch-lexwork-arlesheim-city-20261127t054939z) | lexwork-arlesheim-city | 29 | 0 | 0 | 0 | 9 (0) | keine Änderung `verify-differ` | — |
-| [2026-11-26 05:47](checks/2026-11.md#ch-lexwork-arlesheim-city-20261126t054737z) | lexwork-arlesheim-city | 28 | 0 | 0 | 0 | 9 (0) | keine Änderung `verify-differ` | — |
-| [2026-11-25 05:59](checks/2026-11.md#ch-lexwork-arlesheim-city-20261125t055935z) | lexwork-arlesheim-city | 41 | 0 | 0 | 0 | 10 (0) | keine Änderung `verify-differ` | — |
-| [2026-11-24 11:52](checks/2026-11.md#ch-lexwork-arlesheim-city-20261124t115203z) | lexwork-arlesheim-city | 38 | 9 | 0 | 0 | 9 (0) | Änderungen gefunden | — |
 
 ## Selbst prüfen
 
