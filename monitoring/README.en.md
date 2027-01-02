@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Arlesheim only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-29 15:06 UTC, Arlesheim: systematic collection (arlesheim.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2027-01-02 15:06 UTC, Arlesheim: systematic collection (arlesheim.tlex.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,24 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 15:06](checks/2027-01.md#ch-lexwork-arlesheim-city-20270102t150629z) | lexwork-arlesheim-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 14:06](checks/2027-01.md#ch-lexwork-arlesheim-city-20270102t140635z) | lexwork-arlesheim-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 13:06](checks/2027-01.md#ch-lexwork-arlesheim-city-20270102t130627z) | lexwork-arlesheim-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 12:08](checks/2027-01.md#ch-lexwork-arlesheim-city-20270102t120807z) | lexwork-arlesheim-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 11:06](checks/2027-01.md#ch-lexwork-arlesheim-city-20270102t110612z) | lexwork-arlesheim-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 10:06](checks/2027-01.md#ch-lexwork-arlesheim-city-20270102t100613z) | lexwork-arlesheim-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 08:07](checks/2027-01.md#ch-lexwork-arlesheim-city-20270102t080730z) | lexwork-arlesheim-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-02 05:00](checks/2027-01.md#ch-lexwork-arlesheim-city-20270102t050013z) | lexwork-arlesheim-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 14:08](checks/2027-01.md#ch-lexwork-arlesheim-city-20270101t140801z) | lexwork-arlesheim-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 13:07](checks/2027-01.md#ch-lexwork-arlesheim-city-20270101t130700z) | lexwork-arlesheim-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 12:06](checks/2027-01.md#ch-lexwork-arlesheim-city-20270101t120658z) | lexwork-arlesheim-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 11:06](checks/2027-01.md#ch-lexwork-arlesheim-city-20270101t110658z) | lexwork-arlesheim-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 10:06](checks/2027-01.md#ch-lexwork-arlesheim-city-20270101t100658z) | lexwork-arlesheim-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 09:07](checks/2027-01.md#ch-lexwork-arlesheim-city-20270101t090701z) | lexwork-arlesheim-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 08:06](checks/2027-01.md#ch-lexwork-arlesheim-city-20270101t080658z) | lexwork-arlesheim-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2027-01-01 05:19](checks/2027-01.md#ch-lexwork-arlesheim-city-20270101t051919z) | lexwork-arlesheim-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-31 11:08](checks/2026-12.md#ch-lexwork-arlesheim-city-20261231t110854z) | lexwork-arlesheim-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-31 05:16](checks/2026-12.md#ch-lexwork-arlesheim-city-20261231t051630z) | lexwork-arlesheim-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 15:06](checks/2026-12.md#ch-lexwork-arlesheim-city-20261229t150630z) | lexwork-arlesheim-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 14:06](checks/2026-12.md#ch-lexwork-arlesheim-city-20261229t140646z) | lexwork-arlesheim-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-29 13:06](checks/2026-12.md#ch-lexwork-arlesheim-city-20261229t130645z) | lexwork-arlesheim-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -126,10 +144,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-12-06 05:51](checks/2026-12.md#ch-lexwork-arlesheim-city-20261206t055118z) | lexwork-arlesheim-city | 21 | 0 | 0 | 0 | 9 (0) | no change `verify-differ` | — |
 | [2026-12-05 05:41](checks/2026-12.md#ch-lexwork-arlesheim-city-20261205t054158z) | lexwork-arlesheim-city | 22 | 0 | 0 | 0 | 9 (0) | no change `verify-differ` | — |
 | [2026-12-04 05:44](checks/2026-12.md#ch-lexwork-arlesheim-city-20261204t054428z) | lexwork-arlesheim-city | 21 | 0 | 0 | 0 | 9 (0) | no change `verify-differ` | — |
-| [2026-12-03 05:43](checks/2026-12.md#ch-lexwork-arlesheim-city-20261203t054314z) | lexwork-arlesheim-city | 21 | 0 | 0 | 0 | 9 (0) | no change `verify-differ` | — |
-| [2026-12-02 05:39](checks/2026-12.md#ch-lexwork-arlesheim-city-20261202t053921z) | lexwork-arlesheim-city | 21 | 0 | 0 | 0 | 10 (0) | no change `verify-differ` | — |
-| [2026-12-01 05:49](checks/2026-12.md#ch-lexwork-arlesheim-city-20261201t054924z) | lexwork-arlesheim-city | 23 | 0 | 0 | 0 | 10 (0) | no change `verify-differ` | — |
-| [2026-11-30 05:43](checks/2026-11.md#ch-lexwork-arlesheim-city-20261130t054328z) | lexwork-arlesheim-city | 28 | 0 | 0 | 0 | 9 (0) | no change `verify-differ` | — |
 
 ## Check it yourself
 
